@@ -11,19 +11,19 @@ class Ibis < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ibiscite/ibis/releases/download/v0.3.11/ibis-macOS-Apple-silicon.tar.gz"
-      sha256 "ecd5f449d2bcba5983dae2e3e93f75eb6284dee6e53d3a977ca5046b3ec35a4e"
+      url "https://github.com/ibiscite/ibis/releases/download/v0.3.13/ibis-macOS-Apple-silicon.tar.gz"
+      sha256 "b7995e2f1323cb0a147b61e6713c93757c7dc56b9b65d00caeb9a279d47c559e"
     end
     on_intel do
-      url "https://github.com/ibiscite/ibis/releases/download/v0.3.11/ibis-macOS-Intel.tar.gz"
-      sha256 "856c46909dc839560626ec469df8050375b8077a95fc8dd5ea4df67f646dd2c6"
+      url "https://github.com/ibiscite/ibis/releases/download/v0.3.13/ibis-macOS-Intel.tar.gz"
+      sha256 "3fefa74ea12e6c778c1612c6023fb47c94117d2c960efb7d8e54e74f811e3135"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ibiscite/ibis/releases/download/v0.3.11/ibis-Linux.tar.gz"
-      sha256 "e1f78969315a86d02d62eea9d66585e20ccf7c6ac28e99d8789d7b4a440b6fea"
+      url "https://github.com/ibiscite/ibis/releases/download/v0.3.13/ibis-Linux.tar.gz"
+      sha256 "de41cb8dabab2410f62e0150e7015c5ae10d124a8f449c590f862a7d2e5d44c8"
     end
   end
 

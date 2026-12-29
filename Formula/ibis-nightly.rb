@@ -3,7 +3,6 @@ class IbisNightly < Formula
   desc "Cite from your reference library"
   homepage "https://ibiscite.org"
   license "AGPL-3.0-or-later"
-  conflicts_with "ibis", because: "both install the ibis command"
 
   on_macos do
     on_arm do
@@ -12,6 +11,8 @@ class IbisNightly < Formula
       sha256 "c964ec52472cb4e3e5cf37945780f1ddf3cc27c53dbfcc34c788b6dde1035db0"
     end
   end
+
+  conflicts_with "ibis", because: "both install the ibis command"
 
   def install
     bin.install "ibis"

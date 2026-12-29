@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question
+    url: https://github.com/ibiscite/ibis/discussions/categories/q-a
+    about: Start here if you are unsure where to ask.
+  - name: Talk through an idea
+    url: https://github.com/ibiscite/ibis/discussions/categories/ideas
+    about: Describe a task you wish were easier or join an existing conversation.
+  - name: Report a problem with Ibis
+    url: https://github.com/ibiscite/ibis/issues/new?template=bug_report.yml
+    about: Tell us what you tried and what happened.
+  - name: Security problem
+    url: https://github.com/ibiscite/ibis/security/advisories/new
+    about: Report vulnerabilities privately.

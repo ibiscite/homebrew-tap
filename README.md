@@ -18,4 +18,6 @@ release's `SHA256SUMS` files. A daily workflow moves it to the newest stable rel
 the new version installs and passes its test. To change the formula, edit
 `.github/scripts/update-formula.sh` and run it; `Formula/ibis.rb` is generated.
 
+Need help installing Ibis? [Ask a question or report a problem](CONTRIBUTING.md).
+
 Ibis is free software under the GNU Affero General Public License 3.0 or later.

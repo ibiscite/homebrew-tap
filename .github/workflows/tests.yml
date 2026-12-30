@@ -22,7 +22,10 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: Homebrew/actions/setup-homebrew@c262868c096d909fc278daa87ed9772967331ea3 # main
+      # Homebrew has no ready-made tools for Intel Macs any more and would build this one
+      # for longer than the job may take. The style is the same on every system.
       - name: Check style
+        if: matrix.os != 'macos-15-intel'
         run: brew style ibiscite/tap
       - name: Install and test
         run: |

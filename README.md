@@ -18,4 +18,17 @@ release's `SHA256SUMS` files. A daily workflow moves it to the newest stable rel
 the new version installs and passes its test. To change the formula, edit
 `.github/scripts/update-formula.sh` and run it; `Formula/ibis.rb` is generated.
 
+There is no Nightly formula any more. If you installed `ibis-nightly`, switch to the
+numbered release:
+
+```sh
+brew uninstall ibis-nightly
+brew install ibiscite/tap/ibis
+```
+
+To keep using a Nightly, download it from the
+[Ibis releases](https://github.com/ibiscite/ibis/releases).
+
+Need help installing Ibis? [Ask a question or report a problem](CONTRIBUTING.md).
+
 Ibis is free software under the GNU Affero General Public License 3.0 or later.
